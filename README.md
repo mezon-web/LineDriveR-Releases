@@ -6,11 +6,22 @@
 
 **[Windows 64bit版をダウンロード（v0.1.6・ZIP・約350 KiB）](https://github.com/mezon-web/LineDriveR-Releases/releases/download/v0.1.6/LineDriveR-v0.1.6-win-x64.zip)**　｜　[遊び方](遊び方.md)　｜　[SHA-256](https://github.com/mezon-web/LineDriveR-Releases/releases/download/v0.1.6/LineDriveR-v0.1.6-win-x64.zip.sha256)　｜　[リリース情報](https://github.com/mezon-web/LineDriveR-Releases/releases/tag/v0.1.6)
 
-[![田園地帯で一般車を追い抜き、雨の峠、湾岸線の吊り橋、近未来都市を走る運転席視点の映像](images/drive.webp)](https://github.com/mezon-web/LineDriveR-Releases/releases/download/v0.1.6/LineDriveR-v0.1.6-drive.mp4)
+## 走行動画（38秒）
 
-**[▶ 走行動画をダウンロード（38秒・走行音付き・MP4・約27 MiB）](https://github.com/mezon-web/LineDriveR-Releases/releases/download/v0.1.6/LineDriveR-v0.1.6-drive.mp4)**
+下のプレーヤーで **▶** を押すと、このページで再生できます。音が出ないときは、プレーヤーのスピーカーアイコンでミュートを解除してください。
 
-上の映像は無音のダイジェストです。音付きの動画では、田園地帯で6台を追い抜き、雨の峠へ。17秒からは都市高速の分岐を左に取り、湾岸線の吊り橋へ向かいます。
+https://github.com/user-attachments/assets/6646f363-9155-4560-9710-eac39cde8d99
+
+田園地帯で6台を追い抜き、雨の峠へ。17秒からは都市高速の分岐を左に取り、湾岸線の吊り橋へ向かいます。
+
+[動画を保存する（MP4・約27 MiB）](https://github.com/mezon-web/LineDriveR-Releases/releases/download/v0.1.6/LineDriveR-v0.1.6-drive.mp4)
+
+<details>
+<summary>無音のダイジェストを見る（約9秒）</summary>
+
+![田園地帯、雨の峠、湾岸線、近未来都市を走る運転席視点の映像](images/drive.webp)
+
+</details>
 
 ## 最初のドライブ
 
