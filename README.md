@@ -78,3 +78,7 @@ ZIPをすべて展開し、`LineDriveR.exe` を起動してください。
 
 Created by Mezon-R<br>
 開発・発行　Mezon-R　｜　© 2026 Mezon-R
+
+---
+
+**[Mezon-R 総合カタログ](https://github.com/mezon-web)**　ほかのゲームやWindowsアプリを画像付きで紹介しています。
