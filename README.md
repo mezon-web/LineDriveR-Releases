@@ -4,19 +4,28 @@
 
 光の線で描いた10コースを、7台の運転席から自由に走るWindows用ドライブゲームです。制限時間もゴールもありません。
 
-**[ゲームをダウンロード](https://github.com/mezon-web/LineDriveR-Releases/releases/download/v0.1.6/LineDriveR-v0.1.6-win-x64.zip)**　｜　v0.1.6・Windows x64・ZIP・約358 KB
+**[ゲームをダウンロード](https://github.com/mezon-web/LineDriveR-Releases/releases/download/v0.1.7/LineDriveR-v0.1.7-win-x64.zip)**　｜　v0.1.7・Windows x64・ZIP・約363 KB
 
-[遊び方](遊び方.md)　｜　[走行動画](#走行動画)　｜　[更新内容](https://github.com/mezon-web/LineDriveR-Releases/releases/tag/v0.1.6)　｜　[リリース一覧](https://github.com/mezon-web/LineDriveR-Releases/releases)　｜　[SHA-256](https://github.com/mezon-web/LineDriveR-Releases/releases/download/v0.1.6/LineDriveR-v0.1.6-win-x64.zip.sha256)
+[遊び方](遊び方.md)　｜　[走行動画](#走行動画)　｜　[更新内容](https://github.com/mezon-web/LineDriveR-Releases/releases/tag/v0.1.7)　｜　[リリース一覧](https://github.com/mezon-web/LineDriveR-Releases/releases)　｜　[SHA-256](https://github.com/mezon-web/LineDriveR-Releases/releases/download/v0.1.7/LineDriveR-v0.1.7-win-x64.zip.sha256)
 
 ## 走行動画
+
+下のプレーヤーで **▶** を押すと、38秒の走行動画を再生できます。エンジン音や雨音を聞くには、スピーカーアイコンでミュートを解除してください。
+
+https://github.com/user-attachments/assets/0a17d817-b766-4558-994c-a077a67e63e1
+
+**[38秒版を保存する（MP4・約28.0 MB）](https://github.com/mezon-web/LineDriveR-Releases/releases/download/v0.1.7/LineDriveR-v0.1.7-drive.mp4)**
+
+38秒版では田園地帯で6台を追い抜き、雨の峠を走ります。17秒からは都市高速の分岐を左に取り、湾岸線の吊り橋へ向かいます。
+
+<details>
+<summary>約9秒の無音ダイジェストを見る</summary>
 
 田園地帯から雨の峠へ。運転席から見える景色を約9秒の無音ダイジェストで紹介します。
 
 ![田園地帯、雨の峠、湾岸線、近未来都市を走る運転席視点の映像](images/drive.webp)
 
-**[38秒版を保存する（MP4・約28.0 MB）](https://github.com/mezon-web/LineDriveR-Releases/releases/download/v0.1.6/LineDriveR-v0.1.6-drive.mp4)**
-
-38秒版では田園地帯で6台を追い抜き、雨の峠を走ります。17秒からは都市高速の分岐を左に取り、湾岸線の吊り橋へ向かいます。
+</details>
 
 ## 起動方法
 
