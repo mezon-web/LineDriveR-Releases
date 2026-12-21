@@ -4,30 +4,25 @@
 
 光の線で描いた10コースを、7台の運転席から自由に走るWindows用ドライブゲームです。制限時間もゴールもありません。
 
-**[Windows 64bit版をダウンロード（v0.1.6・ZIP・約350 KiB）](https://github.com/mezon-web/LineDriveR-Releases/releases/download/v0.1.6/LineDriveR-v0.1.6-win-x64.zip)**　｜　[遊び方](遊び方.md)　｜　[SHA-256](https://github.com/mezon-web/LineDriveR-Releases/releases/download/v0.1.6/LineDriveR-v0.1.6-win-x64.zip.sha256)　｜　[リリース情報](https://github.com/mezon-web/LineDriveR-Releases/releases/tag/v0.1.6)
+**[ゲームをダウンロード](https://github.com/mezon-web/LineDriveR-Releases/releases/download/v0.1.6/LineDriveR-v0.1.6-win-x64.zip)**　｜　v0.1.6・Windows x64・ZIP・約358 KB
 
-## 走行動画（38秒）
+[遊び方](遊び方.md)　｜　[走行動画](#走行動画)　｜　[更新内容](https://github.com/mezon-web/LineDriveR-Releases/releases/tag/v0.1.6)　｜　[リリース一覧](https://github.com/mezon-web/LineDriveR-Releases/releases)　｜　[SHA-256](https://github.com/mezon-web/LineDriveR-Releases/releases/download/v0.1.6/LineDriveR-v0.1.6-win-x64.zip.sha256)
 
-下のプレーヤーで **▶** を押すと、このページで再生できます。音が出ないときは、プレーヤーのスピーカーアイコンでミュートを解除してください。
+## 走行動画
 
-https://github.com/user-attachments/assets/6646f363-9155-4560-9710-eac39cde8d99
-
-田園地帯で6台を追い抜き、雨の峠へ。17秒からは都市高速の分岐を左に取り、湾岸線の吊り橋へ向かいます。
-
-[動画を保存する（MP4・約27 MiB）](https://github.com/mezon-web/LineDriveR-Releases/releases/download/v0.1.6/LineDriveR-v0.1.6-drive.mp4)
-
-<details>
-<summary>無音のダイジェストを見る（約9秒）</summary>
+田園地帯から雨の峠へ。運転席から見える景色を約9秒の無音ダイジェストで紹介します。
 
 ![田園地帯、雨の峠、湾岸線、近未来都市を走る運転席視点の映像](images/drive.webp)
 
-</details>
+**[38秒版を保存する（MP4・約28.0 MB）](https://github.com/mezon-web/LineDriveR-Releases/releases/download/v0.1.6/LineDriveR-v0.1.6-drive.mp4)**
+
+38秒版では田園地帯で6台を追い抜き、雨の峠を走ります。17秒からは都市高速の分岐を左に取り、湾岸線の吊り橋へ向かいます。
 
 ## 最初のドライブ
 
 ZIPをすべて展開し、`LineDriveR.exe` を起動してください。最初は雨の夜の峠道。**Enter** で走行を始め、**W** で加速、**A・D** でハンドルを切り、**S** でブレーキをかけます。マウスやXInputゲームパッドでも運転できます。
 
-Windows x64とOpenGL 3.3以上に対応したグラフィックスドライバーが必要です。インストールやプレイ中のネット接続は不要です。
+OpenGL 3.3以上に対応したグラフィックスドライバーが必要です。インストールやプレイ中のネット接続は不要です。
 
 ## テールランプを追いかけて
 
@@ -65,6 +60,13 @@ Windows x64とOpenGL 3.3以上に対応したグラフィックスドライバ�
 
 **F2** で天候、**F3** で時間帯、**F4** で交通量を切り替えられます。雨や雪ではタイヤが滑りやすくなるので、ブレーキは少し早めに。
 
-[操作方法・車種・分岐一覧を見る](遊び方.md)　｜　[リリース一覧](https://github.com/mezon-web/LineDriveR-Releases/releases)
+[操作方法・車種・分岐一覧を見る](遊び方.md)
 
-Created by Mezon-R　© 2026 Mezon-R
+## 設定と更新
+
+設定は `LineDriveR.exe` の隣の `UserData/settings.txt` に保存されます。次回の更新時はゲームを終了し、`UserData` をフォルダーごと新しいEXEの隣にコピーしてください。
+
+## クレジット
+
+Created by Mezon-R<br>
+開発・発行　Mezon-R　｜　© 2026 Mezon-R
