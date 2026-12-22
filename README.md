@@ -29,7 +29,7 @@ https://github.com/user-attachments/assets/983ebe47-8302-4bf5-8c81-462e4d153d1c
 
 ## 起動方法
 
-ZIPをすべて展開し、`LineDriveR.exe` を起動してください。
+ZIPを展開し、`LineDriveR-v0.1.8-win-x64` フォルダー内の `LineDriveR.exe` を起動してください。
 
 最初は雨の夜の峠道。**Enter** で走行を始め、**W** で加速、**A・D** でハンドルを切り、**S** でブレーキをかけます。マウスやXInputゲームパッドでも運転できます。
 
