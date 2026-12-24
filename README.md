@@ -1,4 +1,4 @@
-# LineDriveR
+# LineDriveR　<sub><sup>[👏 Web拍手を送る](https://script.google.com/macros/s/AKfycbwu87NOfI1D063CgzvcfWmPQ9T2pOKdOXh_JVX5nop_zGRQxTA-IVnkT5i3uCxl1rCQSg/exec?app=TGluZURyaXZlUg)</sup></sub>
 
 **雨の峠を抜けたら、次はどこへ行こう。**
 
@@ -6,7 +6,7 @@
 
 **[ゲームをダウンロード](https://github.com/mezon-web/LineDriveR-Releases/releases/download/v0.1.8/LineDriveR-v0.1.8-win-x64.zip)**　｜　v0.1.8・Windows x64・ZIP・約432 KB
 
-[遊び方](遊び方.md)　｜　[走行動画](#走行動画)　｜　[更新内容](https://github.com/mezon-web/LineDriveR-Releases/releases/tag/v0.1.8)　｜　[リリース一覧](https://github.com/mezon-web/LineDriveR-Releases/releases)　｜　[SHA-256](https://github.com/mezon-web/LineDriveR-Releases/releases/download/v0.1.8/LineDriveR-v0.1.8-win-x64.zip.sha256)
+<sup>[遊び方](遊び方.md)　｜　[走行動画](#走行動画)　｜　[更新内容](https://github.com/mezon-web/LineDriveR-Releases/releases/tag/v0.1.8)　｜　[リリース一覧](https://github.com/mezon-web/LineDriveR-Releases/releases)　｜　[SHA-256](https://github.com/mezon-web/LineDriveR-Releases/releases/download/v0.1.8/LineDriveR-v0.1.8-win-x64.zip.sha256)</sup>
 
 ## 走行動画
 
